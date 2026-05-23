@@ -1,0 +1,872 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <!-- Primary SEO Meta Tags -->
+    <title>Masama Training Institute | Premium Digital & Professional Skills Academy</title>
+    <meta name="description" content="Empower your future with practical digital and professional skills. Masama Training Institute offers premium training in IT, Web Development, Graphic Design, Video Editing, and Business Skills in Garowe & Bosaso.">
+    <meta name="keywords" content="Masama Training Institute, Garowe IT training, Bosaso web development, graphic design Somalia, learn coding Somalia, digital skills academy">
+    <meta name="author" content="Masama Training Institute">
+    
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Masama Training Institute | Practical Skills for the Digital World">
+    <meta property="og:description" content="Enroll in premium courses like Web Development, IT Security, Graphic Design, Video Editing, and Business Skills. Located in Garowe & Bosaso.">
+    
+    <!-- Preconnect Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    
+    <!-- FontAwesome for standard UI Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Stylesheet Link -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Scroll Progress Bar -->
+    <div class="scroll-progress" id="scrollProgress"></div>
+
+    <!-- ==========================================================================
+       1. STICKY NAVIGATION BAR
+       ========================================================================== -->
+    <header class="header" id="header">
+        <div class="container nav-container">
+            <!-- Brand Logo -->
+            <a href="#home" class="logo" id="navLogo">
+                <div class="logo-icon">
+                    <i class="fa-solid fa-graduation-cap"></i>
+                </div>
+                <div class="logo-text">Masama<span>.</span></div>
+            </a>
+
+            <!-- Navigation Links -->
+            <nav class="nav-menu" id="navMenu">
+                <a href="#home" class="nav-link active">Home</a>
+                <a href="#about" class="nav-link">About Us</a>
+                <a href="#courses" class="nav-link">Courses</a>
+                <a href="#trainers" class="nav-link">Trainers</a>
+                <a href="#contact" class="nav-link">Contact</a>
+                
+                <!-- Action Buttons inside Mobile Menu (Hidden on desktop) -->
+                <div class="nav-actions mobile-only-actions">
+                    <a href="https://wa.me/252907000000?text=Hello%20Masama%20Training%20Institute,%20I%20would%20like%20to%20inquire%20about%20your%20courses." target="_blank" class="btn btn-accent" id="navMobileWhatsapp">
+                        <i class="fa-brands fa-whatsapp"></i> Chat WhatsApp
+                    </a>
+                    <a href="#register" class="btn btn-primary" id="navMobileRegister">Register Now</a>
+                </div>
+            </nav>
+
+            <!-- Navigation Actions (Desktop view) -->
+            <div class="nav-actions">
+                <!-- WhatsApp Quick Chat Icon -->
+                <a href="https://wa.me/252907000000?text=Hello%20Masama%20Training%20Institute,%20I%20would%20like%20to%20inquire%20about%20your%20courses." target="_blank" class="btn-nav-whatsapp" title="WhatsApp Quick Chat" id="navWhatsappBtn">
+                    <i class="fa-brands fa-whatsapp"></i>
+                </a>
+                
+                <!-- CTA Button -->
+                <a href="#register" class="btn btn-primary" id="navRegisterBtn">Register Now</a>
+                
+                <!-- Mobile Hamburg Menu Trigger -->
+                <button class="hamburger" id="hamburgerBtn" aria-label="Toggle Navigation menu">
+                    <span class="hamburger-line"></span>
+                    <span class="hamburger-line"></span>
+                    <span class="hamburger-line"></span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <!-- ==========================================================================
+           2. HERO SECTION
+           ========================================================================== -->
+        <section class="hero" id="home">
+            <div class="hero-bg-grid"></div>
+            <div class="hero-glow-1"></div>
+            <div class="hero-glow-2"></div>
+            
+            <div class="container hero-content-wrapper">
+                <!-- Hero Left: Content -->
+                <div class="hero-text-content">
+                    <div class="hero-tag">
+                        <span></span> Garowe & Bosaso's Premier Academy
+                    </div>
+                    
+                    <h1 class="hero-title">
+                        Build Your Future With <span>Practical Skills</span>
+                    </h1>
+                    
+                    <p class="hero-subtitle">
+                        High-quality professional training programs designed to help you thrive and succeed in today's competitive digital world.
+                    </p>
+                    
+                    <div class="hero-buttons">
+                        <a href="#courses" class="btn btn-primary" id="heroExploreBtn">
+                            Explore Courses <i class="fa-solid fa-arrow-right"></i>
+                        </a>
+                        <a href="#register" class="btn btn-secondary" id="heroRegisterBtn">
+                            Register Now
+                        </a>
+                    </div>
+                    
+                    <!-- Quick Statistics -->
+                    <div class="hero-stats">
+                        <div class="hero-stat-item">
+                            <span class="hero-stat-number" data-target="1200">0</span>
+                            <span class="hero-stat-label">Graduated Students</span>
+                        </div>
+                        <div class="hero-stat-item">
+                            <span class="hero-stat-number" data-target="15">0</span>
+                            <span class="hero-stat-label">Expert Mentors</span>
+                        </div>
+                        <div class="hero-stat-item">
+                            <span class="hero-stat-number" data-target="2">0</span>
+                            <span class="hero-stat-label">Campuses (Garowe/Bosaso)</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Hero Right: Interactive Digital Illustration -->
+                <div class="hero-visual">
+                    <div class="hero-visual-card">
+                        <div class="hero-visual-header">
+                            <div class="hero-visual-dots">
+                                <span></span>
+                                <span></span>
+                                <span></span>
+                            </div>
+                            <div class="hero-visual-title">masama_academy_v1.0</div>
+                        </div>
+                        
+                        <div class="hero-visual-screen">
+                            <span class="hero-visual-top-badge"><i class="fa-solid fa-bolt"></i> Active Learning</span>
+                            
+                            <div class="hero-visual-body">
+                                <div class="hero-visual-bold">Empowering Young Professionals</div>
+                                <div class="hero-visual-p">Gain hands-on competencies directly aligning with employment standards.</div>
+                            </div>
+                            
+                            <!-- Dynamic Code bars / Graphs -->
+                            <div class="hero-visual-graph">
+                                <div class="hero-visual-bar active-1"></div>
+                                <div class="hero-visual-bar active-2"></div>
+                                <div class="hero-visual-bar active-3"></div>
+                                <div class="hero-visual-bar active-4"></div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Floating Widget Cards for Visual Wow -->
+                    <div class="hero-float-card fc-1">
+                        <div class="fc-icon">
+                            <i class="fa-solid fa-code"></i>
+                        </div>
+                        <div class="fc-text">
+                            <h5>Web Dev Course</h5>
+                            <p>Practical Projects</p>
+                        </div>
+                    </div>
+                    
+                    <div class="hero-float-card fc-2">
+                        <div class="fc-icon">
+                            <i class="fa-solid fa-trophy"></i>
+                        </div>
+                        <div class="fc-text">
+                            <h5>Accredited Certs</h5>
+                            <p>Garowe & Bosaso</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Animated Scroll indicator -->
+            <a href="#about" class="scroll-indicator" id="scrollIndicator">
+                <span>Discover More</span>
+                <div class="scroll-mouse">
+                    <div class="scroll-wheel"></div>
+                </div>
+            </a>
+        </section>
+
+        <!-- ==========================================================================
+           3. ABOUT US SECTION
+           ========================================================================== -->
+        <section class="about section-padding" id="about">
+            <div class="container about-wrapper">
+                <!-- Left Column: Visual Showcase -->
+                <div class="about-visual-showcase reveal-left">
+                    <div class="about-img-box img-1">
+                        <div class="logo-icon">
+                            <i class="fa-solid fa-university"></i>
+                        </div>
+                        <div>
+                            <h3>Masama Training Institute</h3>
+                            <p>Established to bridge the technological and business skill gaps in East Africa.</p>
+                        </div>
+                    </div>
+                    <div class="about-img-box img-2">
+                        <h4>Garowe Campus</h4>
+                        <p>Capital branch, state-of-the-art labs</p>
+                    </div>
+                    <div class="about-img-box img-3">
+                        <h4>Bosaso Campus</h4>
+                        <p>Commercial hub, high-speed networks</p>
+                    </div>
+                    
+                    <div class="about-badge-float">
+                        <h4 id="statCounterYears">5+</h4>
+                        <p>Years of Service</p>
+                    </div>
+                </div>
+                
+                <!-- Right Column: Text Content & Values -->
+                <div class="about-text-content reveal-right">
+                    <div class="badge badge-accent">
+                        <i class="fa-solid fa-circle-info"></i> Who We Are
+                    </div>
+                    
+                    <h2 class="section-title">
+                        Dedicated To Shaping <span>Successful Careers</span>
+                    </h2>
+                    
+                    <p class="about-desc">
+                        Masama Training Institute is a premium, licensed educational academy operating in both **Garowe and Bosaso**. We provide students with comprehensive, career-focused skill sets required to excel in the digital economy.
+                    </p>
+                    
+                    <!-- Vision and Mission Cards -->
+                    <div class="about-pillar-grid">
+                        <div class="about-pillar-card">
+                            <div class="about-pillar-header">
+                                <div class="about-pillar-icon">
+                                    <i class="fa-solid fa-eye"></i>
+                                </div>
+                                <h3 class="about-pillar-title">Our Vision</h3>
+                            </div>
+                            <p class="about-pillar-desc">
+                                To be the premier digital education provider in Somalia, equipping students with localized and international market skills.
+                            </p>
+                        </div>
+                        
+                        <div class="about-pillar-card">
+                            <div class="about-pillar-header">
+                                <div class="about-pillar-icon">
+                                    <i class="fa-solid fa-bullseye"></i>
+                                </div>
+                                <h3 class="about-pillar-title">Our Mission</h3>
+                            </div>
+                            <p class="about-pillar-desc">
+                                To deliver highly practical, affordable, and accredited professional education that drives employability and entrepreneurship.
+                            </p>
+                        </div>
+                    </div>
+                    
+                    <!-- Why Choose Us checklist -->
+                    <div class="about-list">
+                        <div class="about-list-item">
+                            <i class="fa-solid fa-circle-check"></i>
+                            100% Practical and Project-Based Learning
+                        </div>
+                        <div class="about-list-item">
+                            <i class="fa-solid fa-circle-check"></i>
+                            Expert Instructors with Industry Experience
+                        </div>
+                        <div class="about-list-item">
+                            <i class="fa-solid fa-circle-check"></i>
+                            State-of-the-art Computer Labs in Garowe & Bosaso
+                        </div>
+                        <div class="about-list-item">
+                            <i class="fa-solid fa-circle-check"></i>
+                            Flexible Class Schedules (Morning, Afternoon & Evening)
+                        </div>
+                    </div>
+                    
+                    <div>
+                        <a href="#register" class="btn btn-primary" id="aboutCTA">Enroll With Us Today</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ==========================================================================
+           4. COURSES SECTION
+           ========================================================================== -->
+        <section class="courses section-padding" id="courses">
+            <div class="container">
+                <div class="text-center reveal">
+                    <div class="badge">
+                        <i class="fa-solid fa-book-open"></i> Academic Programs
+                    </div>
+                    <h2 class="section-title">Explore Our <span>Premium Courses</span></h2>
+                    <p class="section-subtitle">
+                        Select a program that matches your career goals. All courses are fully practical and include dedicated lab sessions, projects, and certification.
+                    </p>
+                </div>
+                
+                <!-- Courses Grid -->
+                <div class="courses-grid">
+                    <!-- Course 1: IT Training -->
+                    <div class="course-card reveal" style="transition-delay: 0.1s;">
+                        <div>
+                            <div class="course-icon-box">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                                    <rect width="20" height="14" x="2" y="3" rx="2"/>
+                                    <line x1="8" x2="16" y1="21" y2="21"/>
+                                    <line x1="12" x2="12" y1="17" y2="21"/>
+                                </svg>
+                            </div>
+                            <h3 class="course-title">IT Training & Systems</h3>
+                            <p class="course-desc">
+                                Master computer networking, hardware assembly, operating system setup, troubleshooting, and fundamental network security practices.
+                            </p>
+                        </div>
+                        <div>
+                            <div class="course-meta">
+                                <span class="course-duration"><i class="fa-regular fa-clock"></i> 3 Months</span>
+                                <span class="course-badge">Core Course</span>
+                            </div>
+                            <div class="course-action">
+                                <a href="#register" class="btn btn-secondary register-course-trigger" data-course="IT Training">Enroll Now</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Course 2: Graphic Design -->
+                    <div class="course-card accent-type reveal" style="transition-delay: 0.2s;">
+                        <div>
+                            <div class="course-icon-box">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                                    <path d="M12 22C17.5228 22 22 17.5228 22 12C22 6.47715 17.5228 2 12 2C6.47715 2 2 6.47715 2 12C2 17.5228 6.47715 22 12 22Z"/>
+                                    <path d="M7.5 10.5C8.32843 10.5 9 9.82843 9 9C9 8.17157 8.32843 7.5 7.5 7.5C6.67157 7.5 6 8.17157 6 9C6 9.82843 6.67157 10.5 7.5 10.5Z"/>
+                                    <path d="M11.5 7.5C12.3284 7.5 13 6.82843 13 6C13 5.17157 12.3284 4.5 11.5 4.5C10.6716 4.5 10 5.17157 10 6C10 6.82843 10.6716 7.5 11.5 7.5Z"/>
+                                    <path d="M16.5 10.5C17.3284 10.5 18 9.82843 18 9C18 8.17157 17.3284 7.5 16.5 7.5C15.6716 7.5 15 8.17157 15 9C15 9.82843 15.6716 10.5 16.5 10.5Z"/>
+                                    <path d="M6 14C6 14 7.5 12 11.5 12C15.5 12 18 14 18 14C18 14 16 19.5 12 19.5C8 19.5 6 14 6 14Z"/>
+                                </svg>
+                            </div>
+                            <h3 class="course-title">Graphic Design</h3>
+                            <p class="course-desc">
+                                Create stunning visuals using Adobe Photoshop & Illustrator. Learn branding, social media creative designing, typography, and logo generation.
+                            </p>
+                        </div>
+                        <div>
+                            <div class="course-meta">
+                                <span class="course-duration"><i class="fa-regular fa-clock"></i> 2 Months</span>
+                                <span class="course-badge">Creative</span>
+                            </div>
+                            <div class="course-action">
+                                <a href="#register" class="btn btn-secondary register-course-trigger" data-course="Graphic Design">Enroll Now</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Course 3: Web Development -->
+                    <div class="course-card reveal" style="transition-delay: 0.3s;">
+                        <div>
+                            <div class="course-icon-box">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                                    <polyline points="16 18 22 12 16 6"/>
+                                    <polyline points="8 6 2 12 8 18"/>
+                                    <line x1="14" x2="10" y1="4" y2="20"/>
+                                </svg>
+                            </div>
+                            <h3 class="course-title">Web Development</h3>
+                            <p class="course-desc">
+                                Build modern responsive websites from scratch. Covers HTML5, CSS3, JavaScript, UI design frameworks, and deployment strategies.
+                            </p>
+                        </div>
+                        <div>
+                            <div class="course-meta">
+                                <span class="course-duration"><i class="fa-regular fa-clock"></i> 4 Months</span>
+                                <span class="course-badge">Top Pick</span>
+                            </div>
+                            <div class="course-action">
+                                <a href="#register" class="btn btn-secondary register-course-trigger" data-course="Web Development">Enroll Now</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Course 4: Video Editing -->
+                    <div class="course-card accent-type reveal" style="transition-delay: 0.4s;">
+                        <div>
+                            <div class="course-icon-box">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                                    <rect width="14" height="14" x="2" y="5" rx="2" ry="2"/>
+                                    <path d="M22 7l-6 5 6 5V7z"/>
+                                </svg>
+                            </div>
+                            <h3 class="course-title">Video Editing & Production</h3>
+                            <p class="course-desc">
+                                Learn film cutting, sound engineering, color grading, and special effects in Adobe Premiere Pro & After Effects. Perfect for content creators.
+                            </p>
+                        </div>
+                        <div>
+                            <div class="course-meta">
+                                <span class="course-duration"><i class="fa-regular fa-clock"></i> 2 Months</span>
+                                <span class="course-badge">Creative</span>
+                            </div>
+                            <div class="course-action">
+                                <a href="#register" class="btn btn-secondary register-course-trigger" data-course="Video Editing">Enroll Now</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Course 5: Business Skills -->
+                    <div class="course-card reveal" style="transition-delay: 0.5s;">
+                        <div>
+                            <div class="course-icon-box">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                                    <path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/>
+                                    <circle cx="9" cy="7" r="4"/>
+                                    <path d="M22 21v-2a4 4 0 0 0-3-3.87"/>
+                                    <path d="M16 3.13a4 4 0 0 1 0 7.75"/>
+                                </svg>
+                            </div>
+                            <h3 class="course-title">Business & Corporate Skills</h3>
+                            <p class="course-desc">
+                                Improve office administration, digital marketing, public speaking, business communication, and project management fundamentals.
+                            </p>
+                        </div>
+                        <div>
+                            <div class="course-meta">
+                                <span class="course-duration"><i class="fa-regular fa-clock"></i> 3 Months</span>
+                                <span class="course-badge">Careers</span>
+                            </div>
+                            <div class="course-action">
+                                <a href="#register" class="btn btn-secondary register-course-trigger" data-course="Business Skills">Enroll Now</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ==========================================================================
+           5. TRAINERS SECTION
+           ========================================================================== -->
+        <section class="trainers section-padding" id="trainers">
+            <div class="container">
+                <div class="text-center reveal">
+                    <div class="badge badge-accent">
+                        <i class="fa-solid fa-chalkboard-user"></i> Certified Faculty
+                    </div>
+                    <h2 class="section-title">Meet Our <span>Expert Trainers</span></h2>
+                    <p class="section-subtitle">
+                        Learn directly from experienced, certified professionals working actively in their respective industries. 
+                    </p>
+                </div>
+                
+                <!-- Trainers Grid -->
+                <div class="trainers-grid">
+                    <!-- Trainer 1 -->
+                    <div class="trainer-card reveal" style="transition-delay: 0.1s;">
+                        <div class="trainer-visual-wrapper">
+                            <div class="trainer-avatar-mock">AA</div>
+                            <div class="trainer-visual-overlay">
+                                <div class="trainer-socials">
+                                    <a href="#" class="trainer-social-link"><i class="fa-brands fa-linkedin-in"></i></a>
+                                    <a href="#" class="trainer-social-link"><i class="fa-brands fa-twitter"></i></a>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="trainer-details">
+                            <div>
+                                <span class="trainer-position">Systems Specialist</span>
+                                <h3 class="trainer-name">Eng. Abdirahman Ali</h3>
+                                <p class="trainer-specialty">IT & Systems Security</p>
+                            </div>
+                            <p class="trainer-bio">
+                                10+ years of network infrastructure engineering. Dedicated to raising computer systems security professionals.
+                            </p>
+                        </div>
+                    </div>
+
+                    <!-- Trainer 2 -->
+                    <div class="trainer-card reveal" style="transition-delay: 0.2s;">
+                        <div class="trainer-visual-wrapper">
+                            <div class="trainer-avatar-mock">FA</div>
+                            <div class="trainer-visual-overlay">
+                                <div class="trainer-socials">
+                                    <a href="#" class="trainer-social-link"><i class="fa-brands fa-linkedin-in"></i></a>
+                                    <a href="#" class="trainer-social-link"><i class="fa-brands fa-behance"></i></a>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="trainer-details">
+                            <div>
+                                <span class="trainer-position">Creative Director</span>
+                                <h3 class="trainer-name">Faduma Ahmed</h3>
+                                <p class="trainer-specialty">Graphic & Brand Design</p>
+                            </div>
+                            <p class="trainer-bio">
+                                Passionate digital design specialist focused on creative software applications and modern corporate layouts.
+                            </p>
+                        </div>
+                    </div>
+
+                    <!-- Trainer 3 -->
+                    <div class="trainer-card reveal" style="transition-delay: 0.3s;">
+                        <div class="trainer-visual-wrapper">
+                            <div class="trainer-avatar-mock">MF</div>
+                            <div class="trainer-visual-overlay">
+                                <div class="trainer-socials">
+                                    <a href="#" class="trainer-social-link"><i class="fa-brands fa-linkedin-in"></i></a>
+                                    <a href="#" class="trainer-social-link"><i class="fa-brands fa-github"></i></a>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="trainer-details">
+                            <div>
+                                <span class="trainer-position">Tech Lead</span>
+                                <h3 class="trainer-name">Mohamed Farah</h3>
+                                <p class="trainer-specialty">Full Stack Engineering</p>
+                            </div>
+                            <p class="trainer-bio">
+                                Master programmer specializing in modern web applications. Focuses on building scalable student programs.
+                            </p>
+                        </div>
+                    </div>
+
+                    <!-- Trainer 4 -->
+                    <div class="trainer-card reveal" style="transition-delay: 0.4s;">
+                        <div class="trainer-visual-wrapper">
+                            <div class="trainer-avatar-mock">AH</div>
+                            <div class="trainer-visual-overlay">
+                                <div class="trainer-socials">
+                                    <a href="#" class="trainer-social-link"><i class="fa-brands fa-linkedin-in"></i></a>
+                                    <a href="#" class="trainer-social-link"><i class="fa-brands fa-twitter"></i></a>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="trainer-details">
+                            <div>
+                                <span class="trainer-position">Corporate Strategist</span>
+                                <h3 class="trainer-name">Amina Hassan</h3>
+                                <p class="trainer-specialty">Business & Project Lead</p>
+                            </div>
+                            <p class="trainer-bio">
+                                Corporate trainer with expertise in modern office administration, digital markets, and professional correspondence.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ==========================================================================
+           6. STUDENT REGISTRATION FORM
+           ========================================================================== -->
+        <section class="registration section-padding" id="register">
+            <div class="container registration-wrapper">
+                <!-- Form Info Side -->
+                <div class="registration-info-side reveal-left">
+                    <div class="badge">
+                        <i class="fa-solid fa-graduation-cap"></i> Easy Enrollment
+                    </div>
+                    <h2 class="section-title">Start Your Skill-Building <span>Journey Now</span></h2>
+                    <p class="about-desc">
+                        Register today to book your seat! We will contact you immediately via phone or email to confirm schedules and verify payment terms.
+                    </p>
+                    
+                    <div class="reg-feature-list">
+                        <div class="reg-feature-item">
+                            <div class="reg-feature-icon">
+                                <i class="fa-solid fa-envelope-open-text"></i>
+                            </div>
+                            <div class="reg-feature-text">
+                                <h4>Instant Response</h4>
+                                <p>Our campus administrative officers will review and contact you within 2 hours.</p>
+                            </div>
+                        </div>
+                        
+                        <div class="reg-feature-item">
+                            <div class="reg-feature-icon">
+                                <i class="fa-solid fa-money-bill-transfer"></i>
+                            </div>
+                            <div class="reg-feature-text">
+                                <h4>Flexible Tuition Plans</h4>
+                                <p>Pay in convenient monthly installments with mobile money integration (EVC/Zaad).</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Form Interactive Side -->
+                <div class="registration-form-side reveal-right">
+                    <h3 class="form-title">Student Registration</h3>
+                    <p class="form-subtitle">Fill in the fields below to register for your selected course.</p>
+                    
+                    <form id="registrationForm" novalidate>
+                        <div class="form-grid">
+                            <!-- Full Name -->
+                            <div class="form-group full-width">
+                                <label for="regName" class="form-label">Full Name</label>
+                                <div class="form-control-wrapper">
+                                    <input type="text" id="regName" class="form-input" placeholder="e.g. Abdirashid Mohamed Ali" required>
+                                </div>
+                                <span class="form-error-msg" id="regNameError">Name must be at least 3 characters long.</span>
+                            </div>
+
+                            <!-- Phone Number -->
+                            <div class="form-group">
+                                <label for="regPhone" class="form-label">Phone Number</label>
+                                <div class="form-control-wrapper">
+                                    <input type="tel" id="regPhone" class="form-input" placeholder="e.g. +252 90 7xxxxxx" required>
+                                </div>
+                                <span class="form-error-msg" id="regPhoneError">Please enter a valid phone number.</span>
+                            </div>
+
+                            <!-- Email -->
+                            <div class="form-group">
+                                <label for="regEmail" class="form-label">Email Address</label>
+                                <div class="form-control-wrapper">
+                                    <input type="email" id="regEmail" class="form-input" placeholder="e.g. example@domain.com" required>
+                                </div>
+                                <span class="form-error-msg" id="regEmailError">Please enter a valid email address.</span>
+                            </div>
+
+                            <!-- Select Course -->
+                            <div class="form-group">
+                                <label for="regCourse" class="form-label">Select Course</label>
+                                <div class="form-control-wrapper">
+                                    <select id="regCourse" class="form-input" required>
+                                        <option value="" disabled selected>Choose Course</option>
+                                        <option value="IT Training">IT Training & Systems</option>
+                                        <option value="Graphic Design">Graphic Design</option>
+                                        <option value="Web Development">Web Development</option>
+                                        <option value="Video Editing">Video Editing & Production</option>
+                                        <option value="Business Skills">Business & Corporate Skills</option>
+                                    </select>
+                                </div>
+                                <span class="form-error-msg" id="regCourseError">Please select a course program.</span>
+                            </div>
+
+                            <!-- Preferred Location -->
+                            <div class="form-group">
+                                <label for="regLocation" class="form-label">Preferred Location</label>
+                                <div class="form-control-wrapper">
+                                    <select id="regLocation" class="form-input" required>
+                                        <option value="" disabled selected>Choose Location</option>
+                                        <option value="Garowe">Garowe Campus</option>
+                                        <option value="Bosaso">Bosaso Campus</option>
+                                    </select>
+                                </div>
+                                <span class="form-error-msg" id="regLocationError">Please select a campus.</span>
+                            </div>
+
+                            <!-- Message -->
+                            <div class="form-group full-width">
+                                <label for="regMessage" class="form-label">Message / Special Inquiry (Optional)</label>
+                                <div class="form-control-wrapper">
+                                    <textarea id="regMessage" class="form-input" placeholder="Tell us about your learning background or any questions..."></textarea>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <button type="submit" class="btn btn-primary" id="submitRegForm">
+                            Submit Registration <i class="fa-solid fa-paper-plane"></i>
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </section>
+
+        <!-- ==========================================================================
+           7. CONTACT & MAP SECTION
+           ========================================================================== -->
+        <section class="contact section-padding" id="contact">
+            <div class="container">
+                <div class="text-center reveal">
+                    <div class="badge badge-accent">
+                        <i class="fa-solid fa-location-dot"></i> Get In Touch
+                    </div>
+                    <h2 class="section-title">We Are <span>Here To Help</span></h2>
+                    <p class="section-subtitle">
+                        Contact us directly via email or phone, start a dynamic chat on WhatsApp, or visit any of our dual campus locations in Garowe & Bosaso.
+                    </p>
+                </div>
+                
+                <div class="contact-grid">
+                    <!-- Left Column: Contact Cards -->
+                    <div class="contact-info-cards reveal-left">
+                        <div class="contact-card">
+                            <div class="contact-card-icon">
+                                <i class="fa-solid fa-phone"></i>
+                            </div>
+                            <div class="contact-card-details">
+                                <h4>Call or Message</h4>
+                                <p>General Admin Desk:</p>
+                                <p><a href="tel:+252907000000">+252 90 700 0000</a></p>
+                            </div>
+                        </div>
+
+                        <div class="contact-card">
+                            <div class="contact-card-icon">
+                                <i class="fa-solid fa-envelope"></i>
+                            </div>
+                            <div class="contact-card-details">
+                                <h4>Official Email</h4>
+                                <p>Queries & Applications:</p>
+                                <p><a href="mailto:info@masamatraining.edu.so">info@masamatraining.edu.so</a></p>
+                            </div>
+                        </div>
+
+                        <div class="contact-card">
+                            <div class="contact-card-icon">
+                                <i class="fa-solid fa-comments"></i>
+                            </div>
+                            <div class="contact-card-details">
+                                <h4>WhatsApp Support</h4>
+                                <p>Realtime chat response:</p>
+                                <p><a href="https://wa.me/252907000000?text=Hi,%20I'd%20like%20to%20learn%20more%20about%20Masama%20Training%20Institute." target="_blank" style="color: var(--color-accent);">Start Chat Now <i class="fa-solid fa-circle"></i></a></p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Right Column: Location grids & Maps -->
+                    <div class="contact-locations-showcase reveal-right">
+                        <div class="location-grid">
+                            <!-- Location 1: Garowe -->
+                            <div class="location-item-card">
+                                <div class="location-header">
+                                    <h4>Garowe Campus</h4>
+                                    <span>Main Branch</span>
+                                </div>
+                                <div class="location-body">
+                                    <p class="location-address">
+                                        <i class="fa-solid fa-location-dot"></i>
+                                        30th Street, Opp. Ministry of Education, Garowe, Puntland, Somalia
+                                    </p>
+                                    
+                                    <!-- Google Maps Iframe Placeholder -->
+                                    <div class="location-map-placeholder">
+                                        <iframe class="map-embed" src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d15655.438515091604!2d48.4754705!3d8.4116847!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3ded2d609bd8c005%3A0xeab43d3b7cf02a39!2sGarowe%2C%20Somalia!5e0!3m2!1sen!2sus!4v1700000000000!5m2!1sen!2sus" allowfullscreen="" loading="lazy"></iframe>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Location 2: Bosaso -->
+                            <div class="location-item-card">
+                                <div class="location-header">
+                                    <h4>Bosaso Campus</h4>
+                                    <span>Commercial Branch</span>
+                                </div>
+                                <div class="location-body">
+                                    <p class="location-address">
+                                        <i class="fa-solid fa-location-dot"></i>
+                                        Airport Road, Near Central Plaza Hotel, Bosaso, Puntland, Somalia
+                                    </p>
+                                    
+                                    <!-- Google Maps Iframe Placeholder -->
+                                    <div class="location-map-placeholder">
+                                        <iframe class="map-embed" src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d15447.886029344406!2d49.1764835!3d11.2787834!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3d8fa2a63ebd8a5b%3A0x7d65b164f9f72767!2sBosaso%2C%20Somalia!5e0!3m2!1sen!2sus!4v1700000000001!5m2!1sen!2sus" allowfullscreen="" loading="lazy"></iframe>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- ==========================================================================
+       8. WHATSAPP FLOATING BUTTON
+       ========================================================================== -->
+    <a href="https://wa.me/252907000000?text=Hello%20Masama%20Training%20Institute,%20I'm%20visiting%20your%20website%20and%20would%20like%20to%20learn%20more%20about%20the%20courses%20you%20offer." target="_blank" class="whatsapp-float" title="Contact Us on WhatsApp" id="floatingWhatsapp">
+        <i class="fa-brands fa-whatsapp"></i>
+    </a>
+
+    <!-- ==========================================================================
+       9. FOOTER
+       ========================================================================== -->
+    <footer class="footer">
+        <div class="container footer-top">
+            <!-- Brand Column -->
+            <div class="footer-brand">
+                <a href="#home" class="logo">
+                    <div class="logo-icon">
+                        <i class="fa-solid fa-graduation-cap"></i>
+                    </div>
+                    <div class="logo-text">Masama<span>.</span></div>
+                </a>
+                <p class="footer-desc">
+                    Providing top-tier practical knowledge in IT, design, engineering, and business. Shaping the tech landscape of Garowe and Bosaso.
+                </p>
+                <div class="footer-social-wrapper">
+                    <a href="#" class="footer-social-icon"><i class="fa-brands fa-facebook-f"></i></a>
+                    <a href="#" class="footer-social-icon"><i class="fa-brands fa-twitter"></i></a>
+                    <a href="#" class="footer-social-icon"><i class="fa-brands fa-linkedin-in"></i></a>
+                    <a href="#" class="footer-social-icon"><i class="fa-brands fa-instagram"></i></a>
+                </div>
+            </div>
+            
+            <!-- Quick Links -->
+            <div class="footer-column">
+                <h4>Quick Links</h4>
+                <ul class="footer-links">
+                    <li class="footer-link-item"><a href="#home">Home</a></li>
+                    <li class="footer-link-item"><a href="#about">About Us</a></li>
+                    <li class="footer-link-item"><a href="#courses">Our Courses</a></li>
+                    <li class="footer-link-item"><a href="#trainers">Our Instructors</a></li>
+                    <li class="footer-link-item"><a href="#contact">Contact Support</a></li>
+                </ul>
+            </div>
+
+            <!-- Locations -->
+            <div class="footer-column">
+                <h4>Campuses</h4>
+                <ul class="footer-links">
+                    <li class="footer-link-item"><a href="#contact">Garowe Main Office</a></li>
+                    <li class="footer-link-item"><a href="#contact">Bosaso Local Branch</a></li>
+                    <li class="footer-link-item"><a href="#register">Course Enrollments</a></li>
+                    <li class="footer-link-item"><a href="https://wa.me/252907000000" target="_blank">Student Helpdesk</a></li>
+                </ul>
+            </div>
+
+            <!-- Contact Information -->
+            <div class="footer-column">
+                <h4>Contact Details</h4>
+                <div class="footer-contact-info">
+                    <div class="footer-contact-item">
+                        <i class="fa-solid fa-map-location-dot"></i>
+                        <span>Garowe & Bosaso, Puntland, Somalia</span>
+                    </div>
+                    <div class="footer-contact-item">
+                        <i class="fa-solid fa-phone-volume"></i>
+                        <span>+252 90 700 0000</span>
+                    </div>
+                    <div class="footer-contact-item">
+                        <i class="fa-solid fa-envelope-open-text"></i>
+                        <span>info@masamatraining.edu.so</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Bottom Footer bar -->
+        <div class="container footer-bottom">
+            <div class="footer-copyright">
+                &copy; <span id="copyrightYear">2026</span> Masama Training Institute. All rights reserved.
+            </div>
+            <div class="footer-legal-links">
+                <a href="#">Privacy Policy</a>
+                <a href="#">Terms & Conditions</a>
+                <a href="#">Admissions</a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- ==========================================================================
+       10. TOAST NOTIFICATION CONTAINER
+       ========================================================================== -->
+    <div class="toast-container" id="toastContainer">
+        <!-- Dynmically spawned toast notification alerts appear here -->
+    </div>
+
+    <!-- Core Script Link -->
+    <script src="script.js"></script>
+</body>
+</html>
